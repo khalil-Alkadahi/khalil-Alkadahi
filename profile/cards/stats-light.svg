@@ -55,21 +55,18 @@
   <rect class="card-bg" x="1" y="1" width="628" height="308" rx="14"/>
   
     <text x="34" y="40" font-size="16" font-weight="700" fill="#1E0B0C">GitHub Stats</text>
-    <g transform="translate(508, 22)">
-    <rect x="0" y="0" width="96" height="22" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-    <text x="48" y="15" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7A5E5A">Sample data</text>
-  </g>
+    
     <rect class="drop-block" x="55" y="228" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.00s"/><rect class="drop-block" x="55" y="206" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.06s"/><rect class="drop-block" x="55" y="184" width="54" height="18" rx="4" fill="#F08A80" style="animation-delay:0.12s"/><rect class="drop-block" x="55" y="162" width="54" height="18" rx="4" fill="#F08A80" style="animation-delay:0.18s"/><rect class="drop-block" x="55" y="140" width="54" height="18" rx="4" fill="#E1141A" style="animation-delay:0.24s"/><rect class="drop-block" x="55" y="118" width="54" height="18" rx="4" fill="#E1141A" style="animation-delay:0.30s"/>
-      <text class="drop-num" x="82" y="110" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:0.36s">184</text>
+      <text class="drop-num" x="82" y="110" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:0.36s">133</text>
       <text x="82" y="272" text-anchor="middle" font-size="13" fill="#7A5E5A">Commits</text>
-    <rect class="drop-block" x="159" y="228" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.14s"/><rect class="drop-block" x="159" y="206" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.20s"/><rect class="drop-block" x="159" y="184" width="54" height="18" rx="4" fill="#F08A80" style="animation-delay:0.26s"/>
-      <text class="drop-num" x="186" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:0.32s">14</text>
+    <rect class="drop-block" x="159" y="228" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.14s"/>
+      <text class="drop-num" x="186" y="220" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:0.20s">0</text>
       <text x="186" y="272" text-anchor="middle" font-size="13" fill="#7A5E5A">PRs</text>
-    <rect class="drop-block" x="263" y="228" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.28s"/><rect class="drop-block" x="263" y="206" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.34s"/><rect class="drop-block" x="263" y="184" width="54" height="18" rx="4" fill="#F08A80" style="animation-delay:0.40s"/>
-      <text class="drop-num" x="290" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:0.46s">9</text>
+    <rect class="drop-block" x="263" y="228" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.28s"/>
+      <text class="drop-num" x="290" y="220" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:0.34s">0</text>
       <text x="290" y="272" text-anchor="middle" font-size="13" fill="#7A5E5A">Issues</text>
-    <rect class="drop-block" x="367" y="228" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.42s"/><rect class="drop-block" x="367" y="206" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.48s"/><rect class="drop-block" x="367" y="184" width="54" height="18" rx="4" fill="#F08A80" style="animation-delay:0.54s"/>
-      <text class="drop-num" x="394" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:0.60s">12</text>
+    <rect class="drop-block" x="367" y="228" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.42s"/>
+      <text class="drop-num" x="394" y="220" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:0.48s">0</text>
       <text x="394" y="272" text-anchor="middle" font-size="13" fill="#7A5E5A">Stars</text>
     <rect class="drop-block" x="471" y="228" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.56s"/><rect class="drop-block" x="471" y="206" width="54" height="18" rx="4" fill="#F7C6BF" style="animation-delay:0.62s"/>
       <text class="drop-num" x="498" y="198" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:0.68s">5</text>
