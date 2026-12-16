@@ -1,0 +1,114 @@
+{
+  "username": "khalil-Alkadahi",
+  "name": "KHALIL",
+  "role": "Software Engineer | Mobile Developer | Networking Engineer",
+  "location": "Saudi Arabia",
+  "about": [
+    {
+      "message": "feat: Mobile Developer (Flutter & APIs) at Astool Soft",
+      "date": "2025 - Now"
+    },
+    {
+      "message": "teach: Teaching Assistant (CCNA Networking) at Alhekma Univ.",
+      "date": "2024 - 2026"
+    },
+    {
+      "message": "teach: Teaching Assistant (Web, PHP, C++, Oracle) at UST",
+      "date": "2024 - 2026"
+    },
+    {
+      "message": "ship: Egad & Top Sadad mobile apps on Google Play",
+      "date": "2025"
+    },
+    {
+      "message": "cert: CCNA (3x), Cloud Hosting, Arduino & SPSS",
+      "date": "2023 - 2025"
+    },
+    {
+      "message": "init: B.Sc. Information Technology (GPA 4.0/4.0)",
+      "date": "2021 - 2024"
+    }
+  ],
+  "stack": [
+    { "name": "Flutter", "slug": "flutter" },
+    { "name": "Dart", "slug": "dart" },
+    { "name": "Firebase", "slug": "firebase" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Django", "slug": "django" },
+    { "name": "Flask", "slug": "flask" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "PHP", "slug": "php" },
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "CSS3", "slug": "css" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": ".NET", "slug": "dotnet" },
+    { "name": "MySQL", "slug": "mysql" },
+    { "name": "SQLite", "slug": "sqlite" },
+    { "name": "Git", "slug": "git" }
+  ],
+  "projects": [
+    {
+      "name": "notes_app",
+      "url": "https://github.com/khalil-Alkadahi/notes_app",
+      "description": "Cross-platform notes application powered by Flutter, Dart and native C++.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "tags": ["flutter", "dart", "c++"]
+    },
+    {
+      "name": "grd",
+      "url": "https://github.com/khalil-Alkadahi/grd",
+      "description": "Web application built with JavaScript, CSS, HTML and PowerShell tooling.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "tags": ["javascript", "html", "css"]
+    },
+    {
+      "name": "restaurant",
+      "url": "https://github.com/khalil-Alkadahi/restaurant",
+      "description": "Responsive website for Mama Fish restaurant crafted with HTML, CSS & JS.",
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "tags": ["html", "css", "responsive"]
+    },
+    {
+      "name": "email",
+      "url": "https://github.com/khalil-Alkadahi/email",
+      "description": "Lightweight Python email automation and scripting utility.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["python", "automation", "cli"]
+    }
+  ],
+  "links": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@khalil.alkadhi",
+      "url": "https://instagram.com/",
+      "slug": "instagram"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@khalil-Alkadahi",
+      "url": "https://github.com/khalil-Alkadahi",
+      "slug": "github"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "khalil-alkadhi",
+      "url": "https://www.linkedin.com/in/khalil-alkadhi",
+      "slug": "linkedin"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "Khalilalkadhi@gmail.com",
+      "url": "mailto:Khalilalkadhi@gmail.com",
+      "slug": "gmail"
+    }
+  ]
+}
