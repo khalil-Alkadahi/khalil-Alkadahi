@@ -57,7 +57,7 @@
     <text x="34" y="40" font-size="16" font-weight="700" fill="#FBF3EC">GitHub Stats</text>
     
     <rect class="drop-block" x="55" y="228" width="54" height="18" rx="4" fill="#5A0D12" style="animation-delay:0.00s"/><rect class="drop-block" x="55" y="206" width="54" height="18" rx="4" fill="#5A0D12" style="animation-delay:0.06s"/><rect class="drop-block" x="55" y="184" width="54" height="18" rx="4" fill="#9A1218" style="animation-delay:0.12s"/><rect class="drop-block" x="55" y="162" width="54" height="18" rx="4" fill="#9A1218" style="animation-delay:0.18s"/><rect class="drop-block" x="55" y="140" width="54" height="18" rx="4" fill="#E1141A" style="animation-delay:0.24s"/><rect class="drop-block" x="55" y="118" width="54" height="18" rx="4" fill="#E1141A" style="animation-delay:0.30s"/>
-      <text class="drop-num" x="82" y="110" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:0.36s">133</text>
+      <text class="drop-num" x="82" y="110" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:0.36s">131</text>
       <text x="82" y="272" text-anchor="middle" font-size="13" fill="#A98F8B">Commits</text>
     <rect class="drop-block" x="159" y="228" width="54" height="18" rx="4" fill="#5A0D12" style="animation-delay:0.14s"/>
       <text class="drop-num" x="186" y="220" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:0.20s">0</text>
